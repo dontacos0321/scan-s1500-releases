@@ -1,7 +1,7 @@
 {
- "version": "1.8.0",
- "notes": "控除・税の棚を追加。1枚ずつ取り消し・読み直しができるように(領収書はfreeeに送る前に1分待ちます)。アプリの中から更新できるように。",
- "url": "https://raw.githubusercontent.com/dontacos0321/scan-s1500-releases/main/app/scan-s1500-1.8.0.zip",
- "sha256": "ed485eb9d7b9d4cac3434dd1103558ed79550f56c3d1238ed2cff6891124fbba",
+ "version": "1.8.1",
+ "notes": "保険の控除証明書が「住民税」になることがあったのを直しました。固定資産税・住宅ローン残高・納付の控え・保険のお知らせも見分けます。これまでに読んだ分も、新しい見分け方で名前を付け直します。",
+ "url": "https://raw.githubusercontent.com/dontacos0321/scan-s1500-releases/main/app/scan-s1500-1.8.1.zip",
+ "sha256": "98728fc15482d722ed77141a631c251a0da467f57521338804e29b6f67e141f8",
  "setup": false
 }
