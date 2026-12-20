@@ -1,7 +1,7 @@
 {
- "version": "1.8.1",
- "notes": "保険の控除証明書が「住民税」になることがあったのを直しました。固定資産税・住宅ローン残高・納付の控え・保険のお知らせも見分けます。これまでに読んだ分も、新しい見分け方で名前を付け直します。",
- "url": "https://raw.githubusercontent.com/dontacos0321/scan-s1500-releases/main/app/scan-s1500-1.8.1.zip",
- "sha256": "98728fc15482d722ed77141a631c251a0da467f57521338804e29b6f67e141f8",
+ "version": "1.8.2",
+ "notes": "領収書がfreeeに届かないことがあったのを直しました。送っていない分は「まとめて送る」で送れます。freeeとの連携が切れているときは、読む前に画面でお知らせします。",
+ "url": "https://raw.githubusercontent.com/dontacos0321/scan-s1500-releases/main/app/scan-s1500-1.8.2.zip",
+ "sha256": "e1a76b4ffe418d591a11a836098e1a6cde21f92d7135aa7d8d09a61babf8aa14",
  "setup": false
 }
